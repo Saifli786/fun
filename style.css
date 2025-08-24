@@ -1,0 +1,67 @@
+body {
+    background-color: #ffd6e0; /* Soft pastel pink */
+    text-align: center;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin: 20px 0;
+}
+
+/* Tenor GIF embeds */
+.tenor-gif-embed {
+    max-width: 300px;   /* size of GIF */
+    margin: 20px auto;  /* spacing */
+    display: block;
+    border-radius: 20px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 10px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+.yes {
+    background-color: #ff99cc; /* Light pink */
+    color: white;
+}
+
+.no {
+    background-color: gray; /* Gray */
+    color: white;
+}
+.home-btn {
+    position: fixed;
+    bottom: 20px;   /* distance from bottom */
+    right: 20px;    /* distance from right */
+    background-color: #ff99cc; /* cute pink */
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.home-btn:hover {
+    background-color: #ff66b2;
+    transform: scale(1.1);
+}
